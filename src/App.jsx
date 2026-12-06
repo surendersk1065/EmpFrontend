@@ -18,7 +18,7 @@ function App() {
   const getUser = async () => {
     try {
       const response = await axios.get(
-        "http://localhost:5000/users"
+        "https://empbackend-dx5g.onrender.com/users"
       );
 
       if (response.data.success) {
@@ -58,7 +58,7 @@ function App() {
 
     try {
       const response = await axios.post(
-        "http://localhost:5000/users",
+        "https://empbackend-dx5g.onrender.com/users",
         {
           EmpName: formdata.EmpName,
           Email: formdata.Email,
@@ -105,7 +105,7 @@ function App() {
 
     try {
       const response = await axios.patch(
-        `http://localhost:5000/users/${editId}`,
+        `https://empbackend-dx5g.onrender.com/users/${editId}`,
         {
           EmpName: formdata.EmpName,
           Email: formdata.Email,
@@ -143,7 +143,7 @@ const handleDelete = async (id) => {
 
   try {
     const response = await axios.delete(
-      `http://localhost:5000/users/${id}`
+      `https://empbackend-dx5g.onrender.com/users/${id}`
     );
 
     if (response.data.success) {
